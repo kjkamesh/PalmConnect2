@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">ಪಾಮ್‌ಕನೆಕ್ಟ್</string>
+    <string name="logo">ಲಾಂಛನ</string>
+    <string name="splash_title">ಪಾಮ್‌ಕನೆಕ್ಟ್</string>
+    <string name="splash_subtitle">ಭಾರತದ ಎಣ್ಣೆ ತಾಳೆ ರೈತರನ್ನು ಸಬಲೀಕರಣಗೊಳಿಸುವುದು</string>
+
+    <string name="select_language">ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="choose_preferred_language">ಅಪ್ಲಿಕೇಶನ್ ಇಂಟರ್ಫೇಸ್‌ಗಾಗಿ ನಿಮ್ಮ ಆದ್ಯತೆಯ ಭಾಷೆಯನ್ನು ಆರಿಸಿ.</string>
+    <string name="continue_button">ಮುಂದುವರಿಸಿ</string>
+
+    <string name="language_english">ಆಂಗ್ಲ</string>
+    <string name="language_english_native">English</string>
+    <string name="language_telugu">ತೆಲುಗು</string>
+    <string name="language_telugu_native">తెలుగు</string>
+    <string name="language_hindi">ಹಿಂದಿ</string>
+    <string name="language_hindi_native">हिन्दी</string>
+    <string name="language_tamil">ತಮಿಳು</string>
+    <string name="language_tamil_native">தமிழ்</string>
+    <string name="language_malayalam">ಮಲಯಾಳಂ</string>
+    <string name="language_malayalam_native">മലയാളം</string>
+    <string name="language_marathi">ಮರಾಠಿ</string>
+    <string name="language_marathi_native">मराठी</string>
+    <string name="language_kannada">ಕನ್ನಡ</string>
+    <string name="language_kannada_native">ಕನ್ನಡ</string>
+
+    <string name="login_welcome">ರೈತರಿಗೆ ಸ್ವಾಗತ</string>
+    <string name="login_sign_in_journey">ನಿಮ್ಮ ಪ್ರಯಾಣವನ್ನು ಮುಂದುವರಿಸಲು ಸೈನ್ ಇನ್ ಮಾಡಿ</string>
+    <string name="login_email">ಇಮೇಲ್</string>
+    <string name="login_enter_email">ನಿಮ್ಮ ಇಮೇಲ್ ನಮೂದಿಸಿ</string>
+    <string name="login_password">ಗುಪ್ತಪದ</string>
+    <string name="login_enter_password">ನಿಮ್ಮ ಗುಪ್ತಪದವನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="login_forgot_password">ಗುಪ್ತಪದವನ್ನು ಮರೆತಿರಾ?</string>
+    <string name="login_button">ಲಾಗಿನ್ ಮಾಡಿ</string>
+    <string name="login_no_account">ಖಾತೆ ಇಲ್ಲವೇ?</string>
+    <string name="login_sign_up">ಸೈನ್ ಅಪ್ ಮಾಡಿ</string>
+    <string name="login_secure">ಸುರಕ್ಷಿತ ಲಾಗಿನ್</string>
+    <string name="login_farmers_count">10k+ ರೈತರು</string>
+
+    <string name="complete_profile_title">ಪ್ರೊಫೈಲ್ ಪೂರ್ಣಗೊಳಿಸಿ</string>
+    <string name="back">ಹಿಂದೆ</string>
+    <string name="email">ಇಮೇಲ್</string>
+    <string name="full_name">ಪೂರ್ಣ ಹೆಸರು</string>
+    <string name="enter_your_name">ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="state">ರಾಜ್ಯ</string>
+    <string name="district">ಜಿಲ್ಲೆ</string>
+    <string name="village">ಗ್ರಾಮ</string>
+    <string name="village_name">ಗ್ರಾಮದ ಹೆಸರು</string>
+    <string name="land_size_hectares">ಭೂಮಿಯ ಗಾತ್ರ (ಹೆಕ್ಟೇರ್)</string>
+    <string name="soil_type">ಮಣ್ಣಿನ ಪ್ರಕಾರ</string>
+    <string name="irrigation_type">ನೀರಾವರಿ ಪ್ರಕಾರ</string>
+    <string name="planting_year_optional">ನೆಟ್ಟ ವರ್ಷ (ಐಚ್ಛಿಕ)</string>
+    <string name="planting_year_yyyy">YYYY</string>
+    <string name="save_and_continue">ಉಳಿಸಿ ಮತ್ತು ಮುಂದುವರಿಸಿ</string>
+    <string name="select">ಆಯ್ಕೆಮಾಡಿ</string>
+
+    <string name="state_andhra">ಆಂಧ್ರಪ್ರದೇಶ</string>
+    <string name="state_telangana">ತೆಲಂಗಾಣ</string>
+    <string name="state_tamil_nadu">ತಮಿಳುನಾಡು</string>
+    <string name="state_karnataka">ಕರ್ನಾಟಕ</string>
+
+    <string name="district_guntur">ಗುಂಟೂರು</string>
+    <string name="district_krishna">ಕೃಷ್ಣ</string>
+    <string name="district_visakhapatnam">ವಿಶಾಖಪಟ್ಟಣಂ</string>
+    <string name="district_hyderabad">ಹೈದರಾಬಾದ್</string>
+    <string name="district_warangal">ವಾರಂಗಲ್</string>
+    <string name="district_karimnagar">ಕರೀಂನಗರ</string>
+
+    <string name="soil_red">ಕೆಂಪು ಮಣ್ಣು</string>
+    <string name="soil_black">ಕಪ್ಪು ಮಣ್ಣು</string>
+    <string name="soil_alluvial">ಮೆಕ್ಕಲು ಮಣ್ಣು</string>
+
+    <string name="irrigation_borewell">ಬೋರ್ವೆಲ್</string>
+    <string name="irrigation_canal">ಕಾಲುವೆ</string>
+    <string name="irrigation_rainfed">ಮಳೆ ಆಧಾರಿತ</string>
+
+    <string name="welcome_back">ಮತ್ತೆ ಸ್ವಾಗತ, ಜಾನ್!</string>
+    <string name="farm_dashboard_ready">ನಿಮ್ಮ ಫಾರ್ಮ್ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಸಿದ್ಧವಾಗಿದೆ.</string>
+    <string name="profile_completed">ಪ್ರೊಫೈಲ್ ಪೂರ್ಣಗೊಂಡಿದೆ</string>
+    <string name="all_details_verified">ಎಲ್ಲಾ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗಿದೆ</string>
+    <string name="next_advisory">ಮುಂದಿನ ಸಲಹೆ</string>
+    <string name="fertilizer_due">2 ದಿನಗಳಲ್ಲಿ ಗೊಬ್ಬರ ನೀಡಬೇಕಾಗಿದೆ</string>
+    <string name="free_plan">ಉಚಿತ ಯೋಜನೆ</string>
+    <string name="basic_features_active">ಮೂಲ ವೈಶಿಷ್ಟ್ಯಗಳು ಸಕ್ರಿಯವಾಗಿವೆ</string>
+    <string name="upgrade">ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ</string>
+    <string name="go_to_dashboard">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗೆ ಹೋಗಿ</string>
+</resources>

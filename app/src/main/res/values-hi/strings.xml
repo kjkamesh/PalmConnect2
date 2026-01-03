@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">पामकनेक्ट</string>
+    <string name="logo">प्रतीक</string>
+    <string name="splash_title">पामकनेक्ट</string>
+    <string name="splash_subtitle">भारत के ताड़ तेल किसानों को सशक्त बनाना</string>
+
+    <string name="select_language">भाषा चुनें</string>
+    <string name="choose_preferred_language">ऐप इंटरफ़ेस के लिए अपनी पसंदीदा भाषा चुनें।</string>
+    <string name="continue_button">जारी रखें</string>
+
+    <string name="language_english">अंग्रेज़ी</string>
+    <string name="language_english_native">English</string>
+    <string name="language_telugu">तेलुगू</string>
+    <string name="language_telugu_native">తెలుగు</string>
+    <string name="language_hindi">हिन्दी</string>
+    <string name="language_hindi_native">हिन्दी</string>
+    <string name="language_tamil">तमिल</string>
+    <string name="language_tamil_native">தமிழ்</string>
+    <string name="language_malayalam">मलयालम</string>
+    <string name="language_malayalam_native">മലയാളം</string>
+    <string name="language_marathi">मराठी</string>
+    <string name="language_marathi_native">मराठी</string>
+    <string name="language_kannada">कन्नड़</string>
+    <string name="language_kannada_native">ಕನ್ನಡ</string>
+
+    <string name="login_welcome">किसान का स्वागत है</string>
+    <string name="login_sign_in_journey">अपनी यात्रा जारी रखने के लिए साइन इन करें</string>
+    <string name="login_email">ईमेल</string>
+    <string name="login_enter_email">अपना ईमेल दर्ज करें</string>
+    <string name="login_password">पासवर्ड</string>
+    <string name="login_enter_password">अपना पासवर्ड दर्ज करें</string>
+    <string name="login_forgot_password">पासवर्ड भूल गए?</string>
+    <string name="login_button">लॉग इन करें</string>
+    <string name="login_no_account">कोई खाता नहीं है?</string>
+    <string name="login_sign_up">साइन अप करें</string>
+    <string name="login_secure">सुरक्षित लॉग इन</string>
+    <string name="login_farmers_count">10k+ किसान</string>
+
+    <string name="complete_profile_title">प्रोफ़ाइल पूर्ण करें</string>
+    <string name="back">वापस</string>
+    <string name="email">ईमेल</string>
+    <string name="full_name">पूरा नाम</string>
+    <string name="enter_your_name">अपना नाम दर्ज करें</string>
+    <string name="state">राज्य</string>
+    <string name="district">ज़िला</string>
+    <string name="village">गाँव</string>
+    <string name="village_name">गाँव का नाम</string>
+    <string name="land_size_hectares">भूमि का आकार (हेक्टेयर)</string>
+    <string name="soil_type">मिट्टी का प्रकार</string>
+    <string name="irrigation_type">सिंचाई का प्रकार</string>
+    <string name="planting_year_optional">रोपण वर्ष (वैकल्पिक)</string>
+    <string name="planting_year_yyyy">YYYY</string>
+    <string name="save_and_continue">सहेजें और जारी रखें</string>
+    <string name="select">चुनें</string>
+
+    <string name="state_andhra">आंध्र प्रदेश</string>
+    <string name="state_telangana">तेलंगाना</string>
+    <string name="state_tamil_nadu">तमिलनाडु</string>
+    <string name="state_karnataka">कर्नाटक</string>
+
+    <string name="district_guntur">गुंटूर</string>
+    <string name="district_krishna">कृष्णा</string>
+    <string name="district_visakhapatnam">विशाखापत्तनम</string>
+    <string name="district_hyderabad">हैदराबाद</string>
+    <string name="district_warangal">वारंगल</string>
+    <string name="district_karimnagar">करीमनगर</string>
+
+    <string name="soil_red">लाल मिट्टी</string>
+    <string name="soil_black">काली मिट्टी</string>
+    <string name="soil_alluvial">जलोढ़ मिट्टी</string>
+
+    <string name="irrigation_borewell">बोरवेल</string>
+    <string name="irrigation_canal">नहर</string>
+    <string name="irrigation_rainfed">वर्षा आधारित</string>
+
+    <string name="welcome_back">वापस स्वागत है, जॉन!</string>
+    <string name="farm_dashboard_ready">आपका फार्म डैशबोर्ड तैयार है।</string>
+    <string name="profile_completed">प्रोफ़ाइल पूरी हुई</string>
+    <string name="all_details_verified">सभी विवरण सत्यापित</string>
+    <string name="next_advisory">अगली सलाह</string>
+    <string name="fertilizer_due">2 दिनों में उर्वरक देय</string>
+    <string name="free_plan">निःशुल्क योजना</string>
+    <string name="basic_features_active">बुनियादी सुविधाएँ सक्रिय</string>
+    <string name="upgrade">अपग्रेड</string>
+    <string name="go_to_dashboard">डैशबोर्ड पर जाएं</string>
+</resources>

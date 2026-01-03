@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">പാംകണക്ട്</string>
+    <string name="logo">ലോഗോ</string>
+    <string name="splash_title">പാംകണക്ട്</string>
+    <string name="splash_subtitle">ഇന്ത്യയിലെ എണ്ണപ്പന കർഷകരെ ശാക്തീകരിക്കുന്നു</string>
+
+    <string name="select_language">ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+    <string name="choose_preferred_language">അപ്ലിക്കേഷൻ ഇന്റർഫേസിനായി നിങ്ങൾക്കിഷ്ടമുള്ള ഭാഷ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="continue_button">തുടരുക</string>
+
+    <string name="language_english">ഇംഗ്ലീഷ്</string>
+    <string name="language_english_native">English</string>
+    <string name="language_telugu">തെലുങ്ക്</string>
+    <string name="language_telugu_native">తెలుగు</string>
+    <string name="language_hindi">ഹിന്ദി</string>
+    <string name="language_hindi_native">हिन्दी</string>
+    <string name="language_tamil">തമിഴ്</string>
+    <string name="language_tamil_native">தமிழ்</string>
+    <string name="language_malayalam">മലയാളം</string>
+    <string name="language_malayalam_native">മലയാളം</string>
+    <string name="language_marathi">മറാത്തി</string>
+    <string name="language_marathi_native">मराठी</string>
+    <string name="language_kannada">കന്നഡ</string>
+    <string name="language_kannada_native">ಕನ್ನಡ</string>
+
+    <string name="login_welcome">കർഷകന് സ്വാഗതം</string>
+    <string name="login_sign_in_journey">നിങ്ങളുടെ യാത്ര തുടരാൻ സൈൻ ഇൻ ചെയ്യുക</string>
+    <string name="login_email">ഇമെയിൽ</string>
+    <string name="login_enter_email">നിങ്ങളുടെ ഇമെയിൽ നൽകുക</string>
+    <string name="login_password">പാസ്വേഡ്</string>
+    <string name="login_enter_password">നിങ്ങളുടെ പാസ്വേഡ് നൽകുക</string>
+    <string name="login_forgot_password">പാസ്വേഡ് മറന്നോ?</string>
+    <string name="login_button">ലോഗിൻ ചെയ്യുക</string>
+    <string name="login_no_account">അക്കൗണ്ട് ഇല്ലേ?</string>
+    <string name="login_sign_up">സൈൻ അപ്പ് ചെയ്യുക</string>
+    <string name="login_secure">സുരക്ഷിത ലോഗിൻ</string>
+    <string name="login_farmers_count">10k+ കർഷകർ</string>
+
+    <string name="complete_profile_title">പ്രൊഫൈൽ പൂർത്തിയാക്കുക</string>
+    <string name="back">പുറകോട്ട്</string>
+    <string name="email">ഇമെയിൽ</string>
+    <string name="full_name">മുഴുവൻ പേര്</string>
+    <string name="enter_your_name">നിങ്ങളുടെ പേര് നൽകുക</string>
+    <string name="state">സംസ്ഥാനം</string>
+    <string name="district">ജില്ല</string>
+    <string name="village">ഗ്രാമം</string>
+    <string name="village_name">ഗ്രാമത്തിന്റെ പേര്</string>
+    <string name="land_size_hectares">ഭൂമിയുടെ വലിപ്പം (ഹെക്ടറിൽ)</string>
+    <string name="soil_type"> മണ്ണിന്റെ തരം</string>
+    <string name="irrigation_type">ജലസേചന തരം</string>
+    <string name="planting_year_optional">നടീൽ വർഷം (ഓപ്ഷണൽ)</string>
+    <string name="planting_year_yyyy">YYYY</string>
+    <string name="save_and_continue">സേവ് ചെയ്ത് തുടരുക</string>
+    <string name="select">തിരഞ്ഞെടുക്കുക</string>
+
+    <string name="state_andhra">ആന്ധ്രാപ്രദേശ്</string>
+    <string name="state_telangana">തെലങ്കാന</string>
+    <string name="state_tamil_nadu">തമിഴ്നാട്</string>
+    <string name="state_karnataka">കർണാടക</string>
+
+    <string name="district_guntur">ഗുണ്ടൂർ</string>
+    <string name="district_krishna">കൃഷ്ണ</string>
+    <string name="district_visakhapatnam">വിശാഖപട്ടണം</string>
+    <string name="district_hyderabad">ഹൈദരാബാദ്</string>
+    <string name="district_warangal">വാറങ്കൽ</string>
+    <string name="district_karimnagar">കരിംനഗർ</string>
+
+    <string name="soil_red">ചുവന്ന മണ്ണ്</string>
+    <string name="soil_black">കറുത്ത മണ്ണ്</string>
+    <string name="soil_alluvial">എക്കൽ മണ്ണ്</string>
+
+    <string name="irrigation_borewell">കുഴൽക്കിണർ</string>
+    <string name="irrigation_canal">കനാൽ</string>
+    <string name="irrigation_rainfed">മഴയെ ആശ്രയിച്ചുള്ള</string>
+
+    <string name="welcome_back">വീണ്ടും സ്വാഗതം, ജോൺ!</string>
+    <string name="farm_dashboard_ready">നിങ്ങളുടെ ഫാം ഡാഷ്ബോർഡ് തയ്യാറാണ്.</string>
+    <string name="profile_completed">പ്രൊഫൈൽ പൂർത്തിയായി</string>
+    <string name="all_details_verified">എല്ലാ വിവരങ്ങളും പരിശോധിച്ചു</string>
+    <string name="next_advisory">അടുത്ത ഉപദേശം</string>
+    <string name="fertilizer_due">2 ദിവസത്തിനുള്ളിൽ വളം നൽകണം</string>
+    <string name="free_plan">സൗജന്യ പ്ലാൻ</string>
+    <string name="basic_features_active">അടിസ്ഥാന സവിശേഷതകൾ സജീവം</string>
+    <string name="upgrade">അപ്‌ഗ്രേഡുചെയ്യുക</string>
+    <string name="go_to_dashboard">ഡാഷ്ബോർഡിലേക്ക് പോകുക</string>
+</resources>

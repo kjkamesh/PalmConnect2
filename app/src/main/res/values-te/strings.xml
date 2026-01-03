@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">పామ్ కనెక్ట్</string>
+    <string name="logo">లోగో</string>
+    <string name="splash_title">పామ్ కనెక్ట్</string>
+    <string name="splash_subtitle">భారతదేశంలోని ఆయిల్ పామ్ రైతులను శక్తివంతం చేయడం</string>
+
+    <string name="select_language">భాషను ఎంచుకోండి</string>
+    <string name="choose_preferred_language">యాప్ ఇంటర్‌ఫేస్ కోసం మీకు ఇష్టమైన భాషను ఎంచుకోండి.</string>
+    <string name="continue_button">కొనసాగించు</string>
+
+    <string name="language_english">ఇంగ్లీష్</string>
+    <string name="language_english_native">English</string>
+    <string name="language_telugu">తెలుగు</string>
+    <string name="language_telugu_native">తెలుగు</string>
+    <string name="language_hindi">హిందీ</string>
+    <string name="language_hindi_native">हिन्दी</string>
+    <string name="language_tamil">తమిళం</string>
+    <string name="language_tamil_native">தமிழ்</string>
+    <string name="language_malayalam">మలయాళం</string>
+    <string name="language_malayalam_native">മലയാളം</string>
+    <string name="language_marathi">మరాఠీ</string>
+    <string name="language_marathi_native">मराठी</string>
+    <string name="language_kannada">కన్నడ</string>
+    <string name="language_kannada_native">ಕನ್ನಡ</string>
+
+    <string name="login_welcome">రైతుకు స్వాగతం</string>
+    <string name="login_sign_in_journey">మీ ప్రయాణాన్ని కొనసాగించడానికి సైన్ ఇన్ చేయండి</string>
+    <string name="login_email">ఇమెయిల్</string>
+    <string name="login_enter_email">మీ ఇమెయిల్‌ను నమోదు చేయండి</string>
+    <string name="login_password">పాస్‌వర్డ్</string>
+    <string name="login_enter_password">మీ పాస్‌వర్డ్‌ను నమోదు చేయండి</string>
+    <string name="login_forgot_password">పాస్‌వర్డ్ మర్చిపోయారా?</string>
+    <string name="login_button">లాగిన్</string>
+    <string name="login_no_account">ఖాతా లేదా?</string>
+    <string name="login_sign_up">నమోదు చేసుకోండి</string>
+    <string name="login_secure">సురక్షిత లాగిన్</string>
+    <string name="login_farmers_count">10k+ రైతులు</string>
+
+    <string name="complete_profile_title">ప్రొఫైల్‌ను పూర్తి చేయండి</string>
+    <string name="back">వెనుకకు</string>
+    <string name="email">ఇమెయిల్</string>
+    <string name="full_name">పూర్తి పేరు</string>
+    <string name="enter_your_name">మీ పేరును నమోదు చేయండి</string>
+    <string name="state">రాష్ట్రం</string>
+    <string name="district">జిల్లా</string>
+    <string name="village">గ్రామం</string>
+    <string name="village_name">గ్రామం పేరు</string>
+    <string name="land_size_hectares">భూమి పరిమాణం (హెక్టార్లు)</string>
+    <string name="soil_type">నేల రకం</string>
+    <string name="irrigation_type">నీటిపారుదల రకం</string>
+    <string name="planting_year_optional">నాటడం సంవత్సరం (ఐచ్ఛికం)</string>
+    <string name="planting_year_yyyy">YYYY</string>
+    <string name="save_and_continue">సేవ్ చేసి కొనసాగించండి</string>
+    <string name="select">ఎంచుకోండి</string>
+
+    <string name="state_andhra">ఆంధ్రప్రదేశ్</string>
+    <string name="state_telangana">తెలంగాణ</string>
+    <string name="state_tamil_nadu">తమిళనాడు</string>
+    <string name="state_karnataka">కర్ణాటక</string>
+
+    <string name="district_guntur">గుంటూరు</string>
+    <string name="district_krishna">కృష్ణా</string>
+    <string name="district_visakhapatnam">విశాఖపట్నం</string>
+    <string name="district_hyderabad">హైదరాబాద్</string>
+    <string name="district_warangal">వరంగల్</string>
+    <string name="district_karimnagar">కరీంనగర్</string>
+
+    <string name="soil_red">ఎర్ర నేల</string>
+    <string name="soil_black">నల్ల నేల</string>
+    <string name="soil_alluvial">ఒండ్రు నేల</string>
+
+    <string name="irrigation_borewell">బోరుబావి</string>
+    <string name="irrigation_canal">కాలువ</string>
+    <string name="irrigation_rainfed">వర్షాధారం</string>
+
+    <string name="welcome_back">తిరిగి స్వాగతం, జాన్!</string>
+    <string name="farm_dashboard_ready">మీ వ్యవసాయ డాష్‌బోర్డ్ సిద్ధంగా ఉంది.</string>
+    <string name="profile_completed">ప్రొఫైల్ పూర్తయింది</string>
+    <string name="all_details_verified">అన్ని వివరాలు ధృవీకరించబడ్డాయి</string>
+    <string name="next_advisory">తదుపరి సలహా</string>
+    <string name="fertilizer_due">2 రోజుల్లో ఎరువులు వేయాలి</string>
+    <string name="free_plan">ఉచిత ప్రణాళిక</string>
+    <string name="basic_features_active">ప్రాథమిక ఫీచర్లు యాక్టివ్‌గా ఉన్నాయి</string>
+    <string name="upgrade">అప్‌గ్రేడ్ చేయండి</string>
+    <string name="go_to_dashboard">డాష్‌బోర్డ్‌కు వెళ్లండి</string>
+</resources>
